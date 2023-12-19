@@ -1,4 +1,4 @@
-Proxy HTTP/HTTPS/FTP: proxy.ge.dipvvf.it
+Proxy HTTP/HTTPS/FTP: proxy.ge.dipvvf.it oppure proxy.lig.dipvvf.it
 
 Porta: 3128
 
